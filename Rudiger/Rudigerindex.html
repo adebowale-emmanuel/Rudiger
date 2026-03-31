@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rüdiger's Coffee & Bakery — Adlershof, Berlin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="#" class="nav-logo">Rüdiger<span>'s</span></a>
+      <ul class="nav-links">
+        <li><a href="#specialties">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit" class="nav-cta">Find Us</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          Est. Adlershof · Berlin · Artisan Since Day One
+        </div>
+        <h1 class="hero-title">Bake. <em>Brew.</em><br />Belong.</h1>
+        <p class="hero-subtitle">
+          Adlershof's favorite corner for artisan pastries, soulful lunches, and
+          the warmest welcome in Berlin.<br />
+          <strong>Yes, we love your pets. Yes, we take cards.</strong>
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary">View Today's Menu</a>
+          <a href="#visit" class="btn-outline">Visit Us in Adlershof</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- SPECIALTIES -->
+    <section id="specialties">
+      <div class="specialties-header reveal">
+        <div>
+          <span class="section-eyebrow">The Craft</span>
+          <h2 class="section-title">
+            Made with love.<br /><em>Tasted with joy.</em>
+          </h2>
+        </div>
+        <p>
+          Every item on our menu is prepared fresh each morning. From our
+          legendary Bienenstich to handcrafted gelato — quality is not a policy,
+          it's a promise.
+        </p>
+      </div>
+      <div class="grid-3">
+        <div class="specialty-card">
+          <img
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=85"
+            alt="Patisserie"
+            loading="lazy"
+          />
+          <div class="specialty-overlay">
+            <span class="specialty-label">The Patisserie</span>
+            <div class="specialty-line"></div>
+            <h3 class="specialty-name">Cakes & Pastries</h3>
+            <p class="specialty-desc">
+              Bienenstich, Cannoli, and seasonal creations so fresh they melt at
+              the first bite. Baked every morning, gone by noon.
+            </p>
+          </div>
+        </div>
+        <div class="specialty-card">
+          <img
+            src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=85"
+            alt="Kitchen"
+            loading="lazy"
+          />
+          <div class="specialty-overlay">
+            <span class="specialty-label">The Kitchen</span>
+            <div class="specialty-line"></div>
+            <h3 class="specialty-name">Lunch, Elevated</h3>
+            <p class="specialty-desc">
+              From hand-crafted Red Lentil Soup to Penne with tender Filet —
+              hearty lunches with a chef's touch, not a canteen's.
+            </p>
+          </div>
+        </div>
+        <div class="specialty-card">
+          <img
+            src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=85"
+            alt="Gelato"
+            loading="lazy"
+          />
+          <div class="specialty-overlay">
+            <span class="specialty-label">The Gelateria</span>
+            <div class="specialty-line"></div>
+            <h3 class="specialty-name">Unfassbar<br />leckeres Eis</h3>
+            <p class="specialty-desc">
+              "Unbelievably delicious" — as our guests say. Small-batch gelato
+              churned fresh, in flavours that surprise and delight.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODERNITY -->
+    <section id="modernity">
+      <div class="modernity-inner">
+        <div class="modernity-text">
+          <span class="section-eyebrow">The Modern Berliner's Choice</span>
+          <h2 class="section-title">
+            Where comfort<br />meets <em>modernity</em>
+          </h2>
+          <div class="gold-line"></div>
+          <p>
+            We built Rüdiger's for the new Berlin — a place that respects your
+            lifestyle, welcomes your family, and never asks you to hunt for
+            cash.
+          </p>
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="feature-icon">💳</div>
+              <div class="feature-text">
+                <h4>Digitally Friendly</h4>
+                <p>
+                  We accept all major cards, contactless, and Apple Pay. No ATM
+                  hunts. Ever.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🐾</div>
+              <div class="feature-text">
+                <h4>Pets & Families Welcome</h4>
+                <p>
+                  Your four-legged companions are family too. Bring them along —
+                  we have room for everyone.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🎓</div>
+              <div class="feature-text">
+                <h4>Adlershof's Meeting Point</h4>
+                <p>
+                  Steps from the university, surrounded by a community that
+                  values quality and conversation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modernity-visual reveal">
+          <img
+            class="modernity-img"
+            src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=700&q=85"
+            alt="Café interior"
+            loading="lazy"
+          />
+          <div class="modernity-badge">
+            <strong>4.8</strong>
+            <span>★ Google</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews">
+      <div class="reviews-header reveal">
+        <span class="section-eyebrow">What Guests Say</span>
+        <span class="stars">★★★★★</span>
+        <h2 class="section-title">
+          A <em>wall of love</em><br />from Adlershof
+        </h2>
+      </div>
+      <div class="reviews-track-wrapper">
+        <div class="reviews-track" id="reviewsTrack">
+          <!-- duplicated for infinite scroll -->
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              Do yourself a favor and visit this lovely restaurant. Everything
+              we tasted melted in our mouths. Simply extraordinary.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">ህ</div>
+              <div>
+                <div class="review-name">ህይወት አያልነህ</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              Definitely the best café in Adlershof. They accept cards unlike
+              other cafés — a modern gem in the neighbourhood.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">L</div>
+              <div>
+                <div class="review-name">Lokesh</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              The Bienenstich is unlike anything else in Berlin. Fresh, rich,
+              perfectly balanced. I drive 20 minutes just for this.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">M</div>
+              <div>
+                <div class="review-name">Markus B.</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              Brought my dog and my whole family. Everyone was welcomed with
+              genuine warmth. The lentil soup was absolutely divine.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">S</div>
+              <div>
+                <div class="review-name">Sara K.</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              The gelato — unfassbar lecker. My new ritual every Friday after
+              lectures. The staff remember my order. That means everything.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">T</div>
+              <div>
+                <div class="review-name">Tobias W.</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              Do yourself a favor and visit this lovely restaurant. Everything
+              we tasted melted in our mouths. Simply extraordinary.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">ህ</div>
+              <div>
+                <div class="review-name">ህይወት አያልነህ</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              Definitely the best café in Adlershof. They accept cards unlike
+              other cafés — a modern gem in the neighbourhood.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">L</div>
+              <div>
+                <div class="review-name">Lokesh</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              The Bienenstich is unlike anything else in Berlin. Fresh, rich,
+              perfectly balanced. I drive 20 minutes just for this.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">M</div>
+              <div>
+                <div class="review-name">Markus B.</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              Brought my dog and my whole family. Everyone was welcomed with
+              genuine warmth. The lentil soup was absolutely divine.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">S</div>
+              <div>
+                <div class="review-name">Sara K.</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">
+              The gelato — unfassbar lecker. My new ritual every Friday after
+              lectures. The staff remember my order. That means everything.
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">T</div>
+              <div>
+                <div class="review-name">Tobias W.</div>
+                <div class="review-meta">Google Review · ★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+      <div class="menu-header reveal">
+        <span class="section-eyebrow">The Menu</span>
+        <h2 class="section-title">
+          Fresh. <em>Seasonal.</em><br />Always Honest.
+        </h2>
+      </div>
+      <div class="menu-tabs">
+        <button class="tab-btn active" onclick="switchTab('breakfast', this)">
+          Breakfast
+        </button>
+        <button class="tab-btn" onclick="switchTab('lunch', this)">
+          Lunch
+        </button>
+        <button class="tab-btn" onclick="switchTab('sweets', this)">
+          Sweet Treats
+        </button>
+        <button class="tab-btn" onclick="switchTab('drinks', this)">
+          Drinks
+        </button>
+      </div>
+
+      <div class="tab-content active" id="breakfast">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">
+              Menemen <span class="menu-badge">Chef's Pick</span>
+            </div>
+            <div class="menu-item-desc">
+              Turkish-style scrambled eggs with slow-cooked tomatoes, green
+              peppers & herbs. Served with sourdough.
+            </div>
+          </div>
+          <div class="menu-item-price">€9.50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Avocado Toast</div>
+            <div class="menu-item-desc">
+              House-baked sourdough, smashed avocado, poached egg, chilli flakes
+              & lemon zest.
+            </div>
+          </div>
+          <div class="menu-item-price">€10.90</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Croissant Plate</div>
+            <div class="menu-item-desc">
+              Butter croissant, seasonal jam, clotted cream & a fruit garnish.
+              Baked fresh each morning.
+            </div>
+          </div>
+          <div class="menu-item-price">€6.50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Granola Bowl</div>
+            <div class="menu-item-desc">
+              House-made granola, creamy yoghurt, seasonal berries, honey &
+              toasted almonds.
+            </div>
+          </div>
+          <div class="menu-item-price">€8.50</div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="lunch">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">
+              Rote Linsensuppe <span class="menu-badge">Bestseller</span>
+            </div>
+            <div class="menu-item-desc">
+              Hand-crafted red lentil soup with cumin, lemon & a drizzle of
+              chilli butter. Served with freshly baked sourdough.
+            </div>
+          </div>
+          <div class="menu-item-price">€8.90</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Penne al Filet</div>
+            <div class="menu-item-desc">
+              Penne pasta with tender beef filet, cherry tomatoes, parmesan &
+              fresh basil. Slow-cooked tomato sauce.
+            </div>
+          </div>
+          <div class="menu-item-price">€15.90</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tagessuppe</div>
+            <div class="menu-item-desc">
+              Chef's daily soup — crafted from what the market brings that
+              morning. Ask your server.
+            </div>
+          </div>
+          <div class="menu-item-price">€7.50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Rüdiger's Salad</div>
+            <div class="menu-item-desc">
+              Mixed leaves, roasted vegetables, feta, pomegranate seeds & our
+              house lemon-tahini dressing.
+            </div>
+          </div>
+          <div class="menu-item-price">€11.50</div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="sweets">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">
+              Bienenstich <span class="menu-badge">Signature</span>
+            </div>
+            <div class="menu-item-desc">
+              Our legendary honey-glazed almond cake with vanilla cream filling.
+              Baked each morning in small batches.
+            </div>
+          </div>
+          <div class="menu-item-price">€4.80</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Sicilian Cannoli</div>
+            <div class="menu-item-desc">
+              Crispy pastry shell, ricotta filling, candied orange peel & dark
+              chocolate chips. Filled to order.
+            </div>
+          </div>
+          <div class="menu-item-price">€3.90</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Handgemachtes Eis</div>
+            <div class="menu-item-desc">
+              Small-batch artisan gelato, rotating flavours daily. Ask for
+              today's selection — it's always a surprise.
+            </div>
+          </div>
+          <div class="menu-item-price">€3.20 / scoop</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Seasonal Tart</div>
+            <div class="menu-item-desc">
+              Buttery shortcrust pastry with seasonal fruit, crème pâtissière &
+              a light dusting of powdered sugar.
+            </div>
+          </div>
+          <div class="menu-item-price">€5.20</div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="drinks">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">
+              Cappuccino <span class="menu-badge">House Roast</span>
+            </div>
+            <div class="menu-item-desc">
+              Single-origin espresso, velvety steamed milk, delicate foam. Made
+              with our exclusive Berlin roast blend.
+            </div>
+          </div>
+          <div class="menu-item-price">€3.80</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Flat White</div>
+            <div class="menu-item-desc">
+              Double ristretto, microfoam. The serious coffee drinker's choice.
+            </div>
+          </div>
+          <div class="menu-item-price">€4.20</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Türkischer Çay</div>
+            <div class="menu-item-desc">
+              Traditional double-brewed black tea served in our signature tulip
+              glasses.
+            </div>
+          </div>
+          <div class="menu-item-price">€2.80</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Matcha Latte</div>
+            <div class="menu-item-desc">
+              Ceremonial-grade matcha, oat milk, light honey. A quiet ritual in
+              a cup.
+            </div>
+          </div>
+          <div class="menu-item-price">€5.20</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section id="visit">
+      <div class="visit-inner">
+        <div class="visit-info reveal">
+          <span class="section-eyebrow">Find Us</span>
+          <h2 class="section-title">Come find<br />your <em>corner</em></h2>
+          <div class="gold-line"></div>
+          <div class="info-block">
+            <div class="info-label">Address</div>
+            <div class="info-value">
+              Newtonstraße 6<br />12489 Berlin-Adlershof
+            </div>
+            <div class="info-sub">S-Bahn Adlershof · 3 min walk</div>
+          </div>
+          <div class="info-block">
+            <div class="info-label">Opening Hours</div>
+            <div class="info-value">
+              Mon – Fri: 7:30 – 18:00<br />Saturday: 8:00 – 16:00
+            </div>
+            <div class="info-sub">Sundays we rest (and so should you)</div>
+          </div>
+          <div class="info-block">
+            <div class="info-label">Contact</div>
+            <div class="info-value">+49 30 123 4567</div>
+            <div class="info-sub">hello@rudigers-bakery.de</div>
+          </div>
+        </div>
+        <div class="visit-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2431.2345!2d13.5295!3d52.4328!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a8444a06345f39%3A0x21adf27eb4f8e374!2sAdlershof%2C%20Berlin!5e0!3m2!1sen!2sde!4v1"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Rüdiger's location in Adlershof Berlin"
+          ></iframe>
+          <div class="map-overlay-badge">
+            <strong>Rüdiger's</strong>
+            <span>Adlershof, Berlin</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-logo">Rüdiger<span>'s</span></div>
+      <ul class="footer-links">
+        <li><a href="#specialties">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+      <div class="footer-copy">
+        © 2025 Rüdiger's Coffee & Bakery · Adlershof, Berlin
+      </div>
+    </footer>
+
+    <!-- MOBILE STICKY -->
+    <div class="mobile-sticky">
+      <a href="tel:+4930123456" class="btn-outline">📞 Call Now</a>
+      <a
+        href="https://maps.google.com/?q=Adlershof+Berlin"
+        target="_blank"
+        class="btn-primary"
+        >📍 Directions</a
+      >
+    </div>
+
+    <script>
+      // Custom cursor
+      const cursor = document.getElementById("cursor");
+      const cursorRing = document.getElementById("cursorRing");
+      let mouseX = 0,
+        mouseY = 0;
+      document.addEventListener("mousemove", (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        cursor.style.left = mouseX + "px";
+        cursor.style.top = mouseY + "px";
+        cursorRing.style.left = mouseX + "px";
+        cursorRing.style.top = mouseY + "px";
+      });
+      document
+        .querySelectorAll(
+          "a, button, .specialty-card, .review-card, .menu-item, .feature-item",
+        )
+        .forEach((el) => {
+          el.addEventListener("mouseenter", () => {
+            cursor.classList.add("hover");
+            cursorRing.classList.add("hover");
+          });
+          el.addEventListener("mouseleave", () => {
+            cursor.classList.remove("hover");
+            cursorRing.classList.remove("hover");
+          });
+        });
+
+      // Nav scroll
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 80);
+      });
+
+      // Hero load animation
+      window.addEventListener("load", () => {
+        document.getElementById("hero").classList.add("loaded");
+      });
+
+      // Parallax hero
+      window.addEventListener("scroll", () => {
+        const hero = document.querySelector(".hero-bg");
+        if (hero) {
+          hero.style.transform = `scale(1.08) translateY(${window.scrollY * 0.3}px)`;
+        }
+      });
+
+      // Intersection observer for reveal
+      const reveals = document.querySelectorAll(".reveal");
+      const featureItems = document.querySelectorAll(".feature-item");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 },
+      );
+      reveals.forEach((el) => observer.observe(el));
+
+      const featureObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry, i) => {
+            if (entry.isIntersecting) {
+              setTimeout(() => entry.target.classList.add("visible"), i * 120);
+              featureObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.2 },
+      );
+      featureItems.forEach((el) => featureObserver.observe(el));
+
+      // Menu tabs
+      function switchTab(tabId, btn) {
+        document
+          .querySelectorAll(".tab-content")
+          .forEach((t) => t.classList.remove("active"));
+        document
+          .querySelectorAll(".tab-btn")
+          .forEach((b) => b.classList.remove("active"));
+        document.getElementById(tabId).classList.add("active");
+        btn.classList.add("active");
+      }
+
+      // Mobile menu
+      function toggleMenu() {
+        const links = document.querySelector(".nav-links");
+        if (links.style.display === "flex") {
+          links.style.display = "none";
+        } else {
+          links.style.cssText =
+            "display:flex;flex-direction:column;position:fixed;top:64px;left:0;right:0;background:rgba(20,18,16,0.97);backdrop-filter:blur(20px);padding:32px 24px;gap:24px;border-bottom:1px solid rgba(201,147,58,0.18);z-index:99;";
+        }
+      }
+
+      // Smooth scroll for anchors
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", (e) => {
+          const target = document.querySelector(a.getAttribute("href"));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+            // close mobile menu if open
+            const links = document.querySelector(".nav-links");
+            if (links && links.style.flexDirection === "column")
+              links.style.display = "none";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
